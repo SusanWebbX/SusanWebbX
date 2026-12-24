@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello there, I'm SusanWebbX 🔐
 
-<!--
-**SusanWebbX/SusanWebbX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer. Always be shipping.
 
-Here are some ideas to get you started:
+### Toolbox
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- JavaScript, C++ & Python, TypeScript & Node.js, Kotlin & Android, Swift, PHP, Go
+
+### Who am I
+
+- 🔭 Currently building a home lab setup
+- ⚡ Loves bouldering and podcasts
+- 🎯 Interested in developer tooling and testing
+- 🌱 Learning Indonesian and Greek
+
+### Beyond code
+
+- Loves baking
+- Trying to keep the plants alive
